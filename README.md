@@ -35,6 +35,20 @@ CopyPulse provides subtle visual feedback whenever your clipboard changes, witho
 - No account or internet connection required for normal operation.
 - No reading, storing or transmitting clipboard contents.
 
+## Screenshots
+
+### Main application
+
+![CopyPulse main window](assets/screenshots/main-window.png)
+
+### System tray integration
+
+![CopyPulse system tray](assets/screenshots/system-tray.png)
+
+### Installation
+
+![CopyPulse installer](assets/screenshots/installer.png)
+
 ## Download
 
 Download the installer from the [GitHub Releases page](https://github.com/suleimani1/CopyPulse/releases).
