@@ -1,0 +1,68 @@
+name: Feature Request
+description: Suggest an improvement to CopyPulse
+title: "[Feature]: "
+labels:
+  - enhancement
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting improvements to CopyPulse.
+
+        Describe the problem you want to solve and how
+        the proposed feature would help.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What difficulty or limitation are you experiencing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the feature you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use case
+      description: How would this feature improve your workflow?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: Importance
+      options:
+        - Essential for my workflow
+        - Very useful
+        - Nice to have
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative solutions
+      description: Have you considered other ways to solve this problem?
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked for similar feature requests.
+          required: true
